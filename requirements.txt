@@ -1,0 +1,8 @@
+fastapi==0.136.3
+uvicorn==0.48.0
+python-multipart==0.0.30
+pandas==2.3.3
+requests==2.32.5
+pydantic==2.12.5
+starlette==1.2.1
+anyio==4.12.0
